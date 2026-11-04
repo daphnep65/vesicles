@@ -1,4 +1,4 @@
-cimport configparser
+import configparser
 
 def main(): 
 
