@@ -151,14 +151,14 @@ def main():
     f.write("run 10000" + '\n\n')
     
     f.write("fix force vesicle_r addforce " + "-0.2" + " 0.0 0.0" + '\n')
-    f.write("run " + "10000" + '\n')
+    f.write("run " + "6000" + '\n')
     f.write("unfix force" + '\n\n')
     
     f.write(f"dump output all netcdf 5000 x{fraction_negative_curve:.3f}.nc xu yu zu\n") 
     
     f.write("run 10000" + '\n\n')
     f.write("undump eq" + '\n\n')
-    f.write("run 1000000" + '\n')
+    f.write("run 5000000" + '\n')
 
     f.close()
 
